@@ -27,6 +27,6 @@ python syntax.py
 ```
 
 ## 📸 Скриншоты
-![Примеры работы игры в загадки](images/image_001.png)
+![Пример работы](images/image_001.png)
 
 
