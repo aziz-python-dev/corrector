@@ -54,7 +54,7 @@ def main():
         elif ('да' in answer.lower()) or ('хочу' in answer.lower()):
             continue
         
-def check_word(word):
+def check_word(word: str) -> str:
     """Функция check_word выполняет проверку слова на правильность."""
     new_word = word.strip().lower()
     
@@ -68,7 +68,7 @@ def check_word(word):
                  
     return new_word
 
-def revere_word(word):
+def revere_word(word: str) -> str:
     """Перевернуть слово наоборот."""
     lst = list(word); lst.reverse(); rv_word = ''.join(lst)
     return rv_word
